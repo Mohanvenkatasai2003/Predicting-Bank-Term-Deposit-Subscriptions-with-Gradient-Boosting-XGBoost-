@@ -1,0 +1,2 @@
+# Predicting-Bank-Term-Deposit-Subscriptions-with-Gradient-Boosting-XGBoost-
+This repository contains an end‑to‑end machine learning project that predicts whether a bank customer will subscribe to a term deposit using the UCI Bank Marketing dataset. The project is implemented in Python using scikit‑learn and XGBoost, and is designed as a clear, reproducible example for students and practitioners working with tabular.
